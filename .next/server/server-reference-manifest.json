@@ -1,5 +1,28 @@
 {
-  "node": {},
+  "node": {
+    "7f34f696c5b0ec23569ba9d646509fd9205a49f77e": {
+      "workers": {
+        "app/(auth)/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(auth)/login/page": "rsc"
+      }
+    },
+    "7ffc846376e69b9c78e95234c2185ff0bab6f6b43b": {
+      "workers": {
+        "app/(auth)/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(auth)/login/page": "rsc"
+      }
+    }
+  },
   "edge": {},
   "encryptionKey": "1QTQ59Vpbdnj8pZQsjOSLXWL2dAhyRHpcrUisId2F2M="
 }
