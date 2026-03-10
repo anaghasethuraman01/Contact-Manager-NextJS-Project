@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///Users/anaghasethuraman/Desktop/Germany/NextJS/Nextjs15_Tutorials/Contact-Manager-NextJS-Project/src/app/%28auth%29/login/login.module.css"],"sourcesContent":[".login {\n\tpadding: 20px;\n\tfont-size: larger;\n\tcolor: blue;\n}\n"],"names":[],"mappings":"AAAA","debugId":null}}]
+}
