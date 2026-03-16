@@ -1,17 +1,32 @@
 {
   "node": {
-    "7f34f696c5b0ec23569ba9d646509fd9205a49f77e": {
+    "7ffc846376e69b9c78e95234c2185ff0bab6f6b43b": {
       "workers": {
         "app/(auth)/login/page": {
           "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
           "async": false
+        },
+        "app/_not-found/page": {
+          "moduleId": "[project]/.next-internal/server/app/_not-found/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        },
+        "app/contact/page": {
+          "moduleId": "[project]/.next-internal/server/app/contact/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        },
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
         }
       },
       "layer": {
-        "app/(auth)/login/page": "rsc"
+        "app/(auth)/login/page": "rsc",
+        "app/_not-found/page": "action-browser",
+        "app/contact/page": "action-browser",
+        "app/page": "action-browser"
       }
     },
-    "7ffc846376e69b9c78e95234c2185ff0bab6f6b43b": {
+    "7f34f696c5b0ec23569ba9d646509fd9205a49f77e": {
       "workers": {
         "app/(auth)/login/page": {
           "moduleId": "[project]/.next-internal/server/app/(auth)/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",

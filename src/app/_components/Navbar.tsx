@@ -1,9 +1,10 @@
 import Link from "next/link";
 import React from "react";
 import LogoutButton from "./LogoutButton";
+import { getSession } from "../_lib/session";
 
-export default function Navbar() {
-	const session = true;
+const Navbar = async() => {
+	const session = await getSession();
 	return (
 		<nav className="bg-white shadow-sm">
 			<div className="container mx-auto p-4 flex justify-between items-center">
@@ -33,3 +34,4 @@ export default function Navbar() {
 		</nav>
 	);
 }
+export default Navbar;

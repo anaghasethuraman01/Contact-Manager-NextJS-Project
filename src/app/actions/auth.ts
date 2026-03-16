@@ -12,7 +12,7 @@ export const loginAction = async (formdata: FormData) => {
 	try {
 		console.log("URL", `${API_URL}/users?email=${email}&password=${password}`);
 		const response = await axios.get(
-			`${API_URL}/users?email=${email}&password=${password}`,
+			`${API_URL}/users?email=${email}`,
 		);
 		console.log("response", response);
 		const user: UserType = response.data[0];
